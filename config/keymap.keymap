@@ -50,11 +50,11 @@
 
         symbols {
             bindings = <
-&none  &none      &none     &none         &none             &none                              &none     &none     &none      &none          &none   &none
-&none  &kp EXCL   &kp AT    &kp HASH      &kp DOLLAR        &kp PERCENT                        &kp LPAR  &kp RPAR  &kp PIPE   &kp BACKSLASH  &trans  &none
-&none  &kp CARET  &kp AMPS  &kp ASTERISK  &kp BACKSLASH     &kp COLON          &none   &none   &kp LBRC  &kp RBRC  &kp GRAVE  &trans         &trans  &none
-&none  &kp TILDE  &kp PLUS  &kp UNDER     &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES  &trans  &trans  &kp LBKT  &kp RBKT  &trans     &trans         &trans  &none
-&none  &trans     &trans    &trans        &trans            &trans             &trans  &trans  &trans    &none     &none      &trans         &trans  &none
+&none  &none      &none     &none         &none             &none                              &none     &none     &none          &none             &none   &none
+&none  &kp EXCL   &kp AT    &kp HASH      &kp DOLLAR        &kp PERCENT                        &kp LPAR  &kp RPAR  &kp PIPE       &kp BACKSLASH     &trans  &none
+&none  &kp CARET  &kp AMPS  &kp ASTERISK  &kp BACKSLASH     &kp COLON          &none   &none   &kp LBRC  &kp RBRC  &kp GRAVE      &trans            &trans  &none
+&none  &kp TILDE  &kp PLUS  &kp UNDER     &kp SINGLE_QUOTE  &kp DOUBLE_QUOTES  &trans  &trans  &kp LBKT  &kp RBKT  &kp LESS_THAN  &kp GREATER_THAN  &trans  &none
+&none  &trans     &trans    &trans        &trans            &trans             &trans  &trans  &trans    &none     &none          &trans            &trans  &none
             >;
         };
 
