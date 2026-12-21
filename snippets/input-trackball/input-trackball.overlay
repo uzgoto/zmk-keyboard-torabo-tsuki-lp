@@ -18,6 +18,7 @@
     };
 };
 
+/* Auto mouse */
 &zip_temp_layer {
     excluded-positions = <
         25
@@ -37,6 +38,11 @@
     >;
 };
 
+/* Auto mouse */
+&mkp_input_listener {
+    input-processors = <&zip_temp_layer 2 10000>;
+};
+
 / {
     input_processors {
         zip_scroll_x_scaler: zip_scroll_x_scaler {
@@ -54,7 +60,7 @@
         compatible = "zmk,input-listener";
         device = <&pointing_device>;
         /* Auto mouse */
-        input-processors = <&zip_temp_layer 1 1200>;
+        input-processors = <&zip_temp_layer 1 10000>;
 
         scroller {
             layers = <5>;
