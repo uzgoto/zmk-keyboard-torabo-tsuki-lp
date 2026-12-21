@@ -18,6 +18,25 @@
     };
 };
 
+&zip_temp_layer {
+    excluded-positions = <
+        25
+        26
+        27
+        28
+        29
+        32
+        33
+        34
+        35
+        36
+        40
+        42
+        47
+        49
+    >;
+};
+
 / {
     input_processors {
         zip_scroll_x_scaler: zip_scroll_x_scaler {
