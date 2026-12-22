@@ -21,27 +21,27 @@
 /* Auto mouse */
 &zip_temp_layer {
     excluded-positions = <
-        25
-        26
-        27
+        10
+        11
+        12
+        13
+        14
+        15
+        16
+        17
+        18
+        19
+        21
+        23
         28
-        29
-        32
-        33
-        34
-        35
-        36
-        40
-        42
-        47
-        49
+        30
     >;
 };
 
-/* Auto mouse */
+/* Auto mouse
 &mkp_input_listener {
     input-processors = <&zip_temp_layer 1 10000>;
-};
+};*/
 
 / {
     input_processors {
