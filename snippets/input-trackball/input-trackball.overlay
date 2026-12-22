@@ -18,7 +18,7 @@
     };
 };
 
-/* Auto mouse
+/* Auto mouse */
 &zip_temp_layer {
     excluded-positions = <
         10
