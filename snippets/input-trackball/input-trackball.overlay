@@ -18,7 +18,7 @@
     };
 };
 
-/* Auto mouse */
+/* Auto mouse
 &zip_temp_layer {
     excluded-positions = <
         10
@@ -60,7 +60,7 @@
         compatible = "zmk,input-listener";
         device = <&pointing_device>;
         /* Auto mouse */
-        input-processors = <&zip_temp_layer 1 10000>;
+        input-processors = <&zip_temp_layer 1 1000>;
 
         scroller {
             layers = <5>;
