@@ -38,10 +38,10 @@
     >;
 };
 
-/* Auto mouse
+/* Auto mouse */
 &mkp_input_listener {
     input-processors = <&zip_temp_layer 1 10000>;
-};*/
+};
 
 / {
     input_processors {
