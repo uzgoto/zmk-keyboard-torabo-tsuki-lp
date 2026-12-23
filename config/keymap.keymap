@@ -42,11 +42,11 @@
 
         symbols {
             bindings = <
-&none  &none      &none     &none     &none       &none                          &none   &none     &none     &none   &none   &none
-&none  &kp EXCL   &kp AT    &kp HASH  &kp DOLLAR  &kp PERCENT                    &trans  &kp LPAR  &kp RPAR  &trans  &trans  &none
-&none  &kp CARET  &kp AMPS  &trans    &kp PIPE    &kp BACKSLASH  &none   &none   &trans  &kp LBRC  &kp RBRC  &trans  &trans  &none
-&none  &trans     &trans    &trans    &kp GRAVE   &kp TILDE      &trans  &trans  &trans  &kp LBKT  &kp RBKT  &trans  &trans  &none
-&none  &trans     &trans    &trans    &trans      &trans         &trans  &trans  &trans  &none     &none     &trans  &trans  &none
+&none  &none      &none      &none         &none          &none                        &none   &none     &none     &none   &none   &none
+&none  &kp EXCL   &kp AT     &kp HASH      &kp DOLLAR     &kp PERCENT                  &trans  &kp LPAR  &kp RPAR  &trans  &trans  &none
+&none  &kp CARET  &kp AMPS   &kp ASTERISK  &kp MINUS      &kp EQUAL    &none   &none   &trans  &kp LBRC  &kp RBRC  &trans  &trans  &none
+&none  &kp GRAVE  &kp TILDE  &trans        &kp BACKSLASH  &kp PIPE     &trans  &trans  &trans  &kp LBKT  &kp RBKT  &trans  &trans  &none
+&none  &trans     &trans     &trans        &trans         &trans       &trans  &trans  &trans  &none     &none     &trans  &trans  &none
             >;
         };
 
